@@ -2,6 +2,14 @@
   "version": 1,
   "runs": [
     {
+      "at": "2026-12-22T06:04:55.078Z",
+      "trigger": "cron",
+      "ok": true,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "at": "2026-12-21T06:04:55.093Z",
       "trigger": "cron",
       "ok": true,
@@ -227,14 +235,6 @@
     },
     {
       "at": "2026-11-23T06:04:55.116Z",
-      "trigger": "cron",
-      "ok": true,
-      "added": [],
-      "updated": [],
-      "removed": []
-    },
-    {
-      "at": "2026-11-22T06:04:55.144Z",
       "trigger": "cron",
       "ok": true,
       "added": [],
